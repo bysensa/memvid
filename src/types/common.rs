@@ -78,9 +78,9 @@ impl Tier {
     #[must_use]
     pub fn capacity_bytes(self) -> u64 {
         match self {
-            Tier::Free => 50 * 1024 * 1024,              // 50 MB
-            Tier::Dev => 2 * 1024 * 1024 * 1024,         // 2 GB
-            Tier::Enterprise => 10 * 1024 * 1024 * 1024, // 10 GB
+            Tier::Free => 50 * 1024 * 1024 * 1024,              // 50 GB
+            Tier::Dev => 200 * 1024 * 1024 * 1024,         // 200 GB
+            Tier::Enterprise => 1024 * 1024 * 1024 * 1024, // 1 TB
         }
     }
 }
